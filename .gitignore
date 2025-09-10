@@ -1,0 +1,38 @@
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/var/
+/vendor/
+###< symfony/framework-bundle ###
+
+###> phpunit/phpunit ###
+/phpunit.xml
+/.phpunit.cache/
+/.phpunit.result.cache
+###< phpunit/phpunit ###
+
+###> symfony/asset-mapper ###
+/public/assets/
+/assets/vendor/
+###< symfony/asset-mapper ###
+
+###> node / encore ###
+/node_modules/
+/public/build/
+/yarn.lock
+/package-lock.json
+/pnpm-lock.yaml
+###< node / encore ###
+
+###> IDE ###
+/.idea/
+/.vscode/
+/*.iml
+###< IDE ###
+
+###> macOS ###
+.DS_Store
+###< macOS ###
