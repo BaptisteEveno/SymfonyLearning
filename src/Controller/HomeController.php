@@ -10,8 +10,10 @@ use Symfony\Component\Routing\Attribute\Route;
 final class HomeController extends AbstractController
 {
     #[Route("/", name: "home")]
-    function index(Request $request):Response {
-        return new Response("Bonjour " . $request->query->get('name'));
+    function index (): Response
+    {
+        return $this->render('home/index.html.twig', [
+            'title' => 'Bonjour les gens !'
+        ]);
     }
-
 }
